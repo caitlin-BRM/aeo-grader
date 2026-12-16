@@ -1,0 +1,6 @@
+{
+  "name": "aeo-grader",
+  "version": "1.0.0",
+  "description": "Grade a brand's answer engine visibility (AEO) on five dimensions and a 100-point scale, from measured engine readings only, and produce a client scorecard.",
+  "author": { "name": "Black Raven Media" }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "black-raven-aeo",
+  "owner": { "name": "Black Raven Media" },
+  "plugins": [
+    {
+      "name": "aeo-grader",
+      "source": "./",
+      "description": "AEO Grader: scores brand visibility in ChatGPT, Google AI Mode, Google AI Overviews and Claude with web search."
+    }
+  ]
+}
